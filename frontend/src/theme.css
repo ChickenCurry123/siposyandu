@@ -1,0 +1,77 @@
+:root {
+  --green: #0f4c3a;
+  --green-dark: #0b3a2c;
+  --yellow: #ffd84d;
+  --orange: #f26b21;
+  --bg: #f7f7f3;
+  --text: #1d2b26;
+  --muted: #6b7a73;
+  --radius: 20px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+h1, h2, h3, h4, h5, .font-serif {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  color: var(--green);
+}
+
+.card-soft {
+  background: #fff;
+  border: 0;
+  border-radius: var(--radius);
+  box-shadow: 0 8px 24px rgba(15, 76, 58, 0.08);
+}
+
+.btn-pill {
+  border-radius: 999px;
+  padding: 0.65rem 1.5rem;
+  font-weight: 700;
+  border: 2px solid transparent;
+}
+.btn-orange { background: var(--orange); color: #fff; }
+.btn-orange:hover { background: #d95a14; color: #fff; }
+.btn-green { background: var(--green); color: #fff; }
+.btn-green:hover { background: var(--green-dark); color: #fff; }
+.btn-outline-green { border-color: var(--green); color: var(--green); background: transparent; }
+.btn-outline-green:hover { background: var(--green); color: #fff; }
+
+.form-control {
+  border-radius: 12px;
+  padding: 0.7rem 1rem;
+}
+.form-control:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 0.2rem rgba(15, 76, 58, 0.15);
+}
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: var(--green);
+  color: #fff;
+  flex-shrink: 0;
+}
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  margin-bottom: 0.25rem;
+}
+.sidebar a:hover { background: rgba(255, 255, 255, 0.1); color: #fff; }
+.sidebar a.active {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  box-shadow: inset 4px 0 0 var(--yellow);
+}
+.progress-green .progress-bar { background: var(--green); }
+.progress { height: 8px; border-radius: 999px; }
